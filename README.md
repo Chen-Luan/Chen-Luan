@@ -10,7 +10,7 @@
 
 业余游戏制作人兼游戏策划兼翻译员。
 
-![Chen-Luan's GitHub stats](https://github-stats-extended.vercel.app/api?username=Chen-Luan&count_private=true&theme=gruvbox&show_icons=true&show=reviews)
+![Chen-Luan's GitHub stats](https://github-stats-extended.vercel.app/api?username=Chen-Luan&count_private=true&theme=gruvbox&show_icons=true&show=reviews,prs_merged_percentage)
 
 ---
 
